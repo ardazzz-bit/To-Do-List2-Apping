@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Focus Tasks</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- PWA -->
+    <link rel="manifest" href="manifest.json">
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+    <h1>Focus Tasks 🚀</h1>
+
+
+    <input 
+        id="tasksInput"
+        type="text"
+        placeholder="Enter a task..."
+    >
+
+
+    <input
+        id="noteInput"
+        type="text"
+        placeholder="Add a note..."
+    >
+
+
+    <button id="confirmationButton">
+        Add Task
+    </button>
+
+
+
+    <div class="stats">
+
+        <p>
+            Total:
+            <span id="counter">0</span>
+        </p>
+
+        <p>
+            Completed:
+            <span id="completedCounter">0</span>
+        </p>
+
+        <p>
+            Remaining:
+            <span id="remainingCounter">0</span>
+        </p>
+
+    </div>
+
+
+
+
+    <div class="progress-container">
+
+        <div id="progressBar"></div>
+
+    </div>
+
+
+    <p id="progressText">
+        0% Completed
+    </p>
+
+
+
+
+    <button id="clearCompleted">
+        Clear Completed
+    </button>
+
+
+
+    <p id="result"></p>
+
+    <p id="message"></p>
+
+
+
+
+    <div id="editBox" class="hidden">
+
+
+        <input id="editInput" placeholder="Edit task">
+
+        <input id="editNoteInput" placeholder="Edit note">
+
+
+        <button id="saveEdit">
+            Save
+        </button>
+
+
+        <button id="cancelEdit">
+            Cancel
+        </button>
+
+
+    </div>
+
+
+
+
+
+    <div id="taskList"></div>
+
+
+
+</div>
+
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
